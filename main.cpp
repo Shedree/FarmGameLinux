@@ -141,7 +141,7 @@ int main() {
             break;
         case 7:
             if (!ensurePlayer(player)) break;
-            cout << "Приключение подключим на Stage 2.\n";
+            runAdventure(player, current_day, current_hour);
             break;
         }
     } while (choice != 0);

@@ -1,2 +1,4 @@
 #pragma once
-void runAdventure();
+#include "player.h"
+
+void runAdventure(Player* player, int& day, int& hour);
